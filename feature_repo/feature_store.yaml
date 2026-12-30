@@ -1,0 +1,16 @@
+project: mini_fs
+registry: data/registry.db
+provider: local
+online_store:
+  type: redis
+  connection_string: "localhost:6379"
+offline_store:
+  type: postgres
+  host: localhost
+  port: 5432
+  database: feature_store
+  db_schema: public
+  user: feast
+  password: feastpassword
+  sslmode: disable
+entity_key_serialization_version: 2
